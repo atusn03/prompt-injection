@@ -1,0 +1,5 @@
+split,size,malicious,benign
+train,14036,8828,5208
+validation,941,534,407
+test,942,552,390
+total,15919,9914,6005
